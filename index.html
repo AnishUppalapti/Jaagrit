@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jaagrit · Stay awake. Stay alive.</title>
+<meta name="description" content="Jaagrit: anti-sleep driver glasses that measure how you blink, warn before you doze off, and text and call your family if you don't respond.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b14;--card:#0f1729;--hi:#16213a;--line:#22304d;--ink:#f8fafc;--soft:#cbd5e1;--mut:#94a3b8;--sf:#ff7a1a;--am:#ffa726;--gr:#2dd4a3;--rd:#f43f5e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;margin:0;line-height:1.1}
+h2{font-size:clamp(28px,4.5vw,42px);margin-bottom:14px}
+a{color:var(--am)}
+.w{max-width:1140px;margin:0 auto;padding:0 18px}
+section{padding:72px 0}
+.lead{color:var(--soft);font-size:18px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:14px;font:600 16px Poppins,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--hi);color:var(--ink)}
+.btn.p{background:linear-gradient(90deg,#ffb238,var(--sf));color:#1a0f02;border:0}
+.btn:focus-visible{outline:2px solid var(--am);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(7,11,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:62px}
+nav .logo{font:800 22px Poppins,sans-serif;background:linear-gradient(90deg,#ffc145,var(--sf));-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--soft);text-decoration:none;font-size:15px;white-space:nowrap}
+nav .links a:hover{color:var(--am)}
+@media(max-width:640px){nav .links a:not(.dl){display:none}}
+</style>
+<nav><div class="w"><a class="logo" href="#top">Jaagrit</a><div class="links"><a href="#problem">Why</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#score">Fatigue score</a><a class="dl" href="#downloads">Downloads</a></div></div></nav>
+
+<style>
+.hero{padding:64px 0 72px;background:radial-gradient(90% 70% at 70% 0,#3a210b 0,#0b1224 50%,var(--bg) 100%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(56px,10vw,104px);font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#ffc145,var(--sf) 60%,#ff4d3a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .motto{font:600 clamp(22px,3vw,30px) Poppins,sans-serif;margin:8px 0 16px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero svg{width:100%;max-width:460px;justify-self:center}
+.blink{animation:bl 4s infinite;transform-origin:230px 190px}
+@keyframes bl{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@media(max-width:780px){.hero .w{grid-template-columns:1fr}.hero svg{max-width:320px;order:-1}}
+</style>
+<header class="hero" id="top"><div class="w">
+<div>
+<h1>Jaagrit</h1>
+<div class="motto">Stay awake. Stay alive.</div>
+<p class="lead">Smart glasses that watch how a driver blinks, give a live fatigue score, warn <b>before</b> they fall asleep, and send an SMS with location and call the family if the driver doesn't respond.</p>
+<div class="cta"><a class="btn p" href="#downloads">Get the files</a><a class="btn" href="#how">See how it works</a></div>
+</div>
+<svg viewBox="0 0 460 360" role="img" aria-label="Glasses with an IR sensor watching a blinking eye, linked to a phone showing a fatigue gauge">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffc145"/><stop offset=".6" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff4d3a"/></linearGradient></defs>
+<rect x="10" y="70" width="300" height="240" rx="40" fill="#0f1729" stroke="#22304d" stroke-width="2"/>
+<g class="blink"><path d="M90 190 Q160 120 230 190 Q160 260 90 190Z" fill="#16213a" stroke="url(#g)" stroke-width="8" stroke-linejoin="round"/><circle cx="160" cy="190" r="24" fill="url(#g)"/><circle cx="160" cy="190" r="10" fill="#070b14"/></g>
+<path d="M30 140 Q160 96 290 140" fill="none" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/>
+<rect x="244" y="122" width="40" height="22" rx="5" fill="#2dd4a3"/>
+<g stroke="#2dd4a3" stroke-width="3" stroke-dasharray="4 6" opacity=".8"><line x1="250" y1="146" x2="206" y2="182"/><line x1="276" y1="146" x2="222" y2="196"/></g>
+<text x="160" y="290" text-anchor="middle" fill="#94a3b8" font-family="Inter" font-size="15">IR sensor reads every blink</text>
+<rect x="320" y="30" width="130" height="250" rx="22" fill="#070b14" stroke="#33415e" stroke-width="4"/>
+<path d="M353 170 A36 36 0 1 1 417 170" fill="none" stroke="#1e2a42" stroke-width="10" stroke-linecap="round"/>
+<path d="M353 170 A36 36 0 0 1 360 118" fill="none" stroke="#84cc16" stroke-width="10" stroke-linecap="round"/>
+<text x="385" y="152" text-anchor="middle" fill="#f8fafc" font-family="Poppins" font-weight="800" font-size="28">34</text>
+<text x="385" y="74" text-anchor="middle" fill="#ff8a1a" font-family="Poppins" font-weight="800" font-size="18">Jaagrit</text>
+<rect x="338" y="200" width="94" height="30" rx="10" fill="#16213a"/><text x="385" y="220" text-anchor="middle" fill="#2dd4a3" font-family="Inter" font-size="12">Protection ON</text>
+<path d="M310 200 Q318 190 320 180" fill="none" stroke="#60a5fa" stroke-width="3" stroke-dasharray="3 5"/>
+</svg>
+</div></header>
+
+<style>
+.prob{background:#0b1224;border-block:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.stat{border-left:4px solid var(--sf);padding:6px 0 6px 18px}
+.stat b{display:block;font:800 36px Poppins,sans-serif;color:var(--am)}
+.stat span{color:var(--soft)}
+</style>
+<section class="prob" id="problem"><div class="w">
+<h2>Tired drivers don't feel themselves falling asleep</h2>
+<p class="lead">A microsleep lasts a few seconds, but at 100 km/h a 3-second microsleep covers about 80 metres with nobody steering. Long-distance bus and truck drivers, night shifts and early-morning trips are where it happens most. Jaagrit is built to catch the signs early and act fast.</p>
+<div class="stats">
+<div class="stat"><b>2 s</b><span>eyes closed and the glasses vibrate and beep at the ear</span></div>
+<div class="stat"><b>3 s</b><span>a loud buzzer in the pocket box joins in</span></div>
+<div class="stat"><b>6 s</b><span>every emergency contact gets an SMS with live location</span></div>
+</div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.st{background:linear-gradient(180deg,var(--hi),var(--card));border:1px solid var(--line);border-radius:20px;padding:20px}
+.st i{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:#33240e;color:var(--am);font:700 17px Poppins;font-style:normal;margin-bottom:10px}
+.st h3{font-size:18px;margin-bottom:6px}
+.st p{color:var(--mut);margin:0;font-size:15px}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}}
+</style>
+<section id="how"><div class="w">
+<h2>How it works</h2>
+<p class="lead">Three parts work together: the glasses, a pocket box, and a phone app.</p>
+<div class="flow">
+<div class="st"><i>1</i><h3>Glasses watch</h3><p>An IR sensor on the frame sees every blink. A tiny buzzer and a vibration motor sit by the ear.</p></div>
+<div class="st"><i>2</i><h3>Box thinks</h3><p>An ESP32 in the pocket box works out a fatigue score every 2 seconds. A motion sensor checks the vehicle is moving.</p></div>
+<div class="st"><i>3</i><h3>Driver is warned</h3><p>Score rising: a gentle nudge and a voice warning. Eyes shut: vibration, ear beeps, then a loud buzzer.</p></div>
+<div class="st"><i>4</i><h3>Family is told</h3><p>The app texts every contact with a map link, then counts down 10 s and calls. "I'M OKAY" cancels it.</p></div>
+</div>
+</div></section>
+
+<style>
+.feat{background:#0b1224;border-block:1px solid var(--line)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:28px}
+.f{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--card)}
+.f h3{font-size:17px;margin-bottom:6px;color:var(--am)}
+.f p{margin:0;color:var(--soft);font-size:15px}
+</style>
+<section class="feat" id="features"><div class="w">
+<h2>More than an alarm</h2>
+<div class="fg">
+<div class="f"><h3>Live fatigue score</h3><p>A 0–100 score from how long, how often and how slowly the eyes close, shown on an animated gauge.</p></div>
+<div class="f"><h3>Early warning</h3><p>Spots a rising trend and says "take a break soon" before things get dangerous.</p></div>
+<div class="f"><h3>SMS with location</h3><p>Up to 5 emergency contacts get a Google Maps link to where the driver is.</p></div>
+<div class="f"><h3>Auto-call</h3><p>Pick which contact gets the call. A 10 s countdown gives the driver time to cancel.</p></div>
+<div class="f"><h3>Works in the background</h3><p>Keeps protecting with the app closed and the phone locked.</p></div>
+<div class="f"><h3>Trip summaries</h3><p>Every trip gets a rating, a fatigue graph, time spent tired and alerts sent.</p></div>
+<div class="f"><h3>No false alarms when parked</h3><p>Resting with eyes shut in a parked vehicle doesn't trigger anything.</p></div>
+<div class="f"><h3>Snooze button</h3><p>A button on the box pauses alerts for a short break, with a yellow light while snoozed.</p></div>
+</div>
+</div></section>
+
+<style>
+.bars{margin-top:26px;display:grid;gap:14px;max-width:760px}
+.bar{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 46px;gap:12px;align-items:center}
+.bar span{color:var(--soft)}
+.track{height:16px;border-radius:9px;background:#1e2a42;overflow:hidden}
+.track div{height:100%;border-radius:9px}
+.bar b{font-family:Poppins;text-align:right}
+.lv{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.lv div{padding:8px 14px;border-radius:12px;border:1px solid var(--line);font-size:15px}
+</style>
+<section id="score"><div class="w">
+<h2>The fatigue score</h2>
+<p class="lead">Every 2 seconds the glasses look back over the last 60 seconds and add up three eye signals.</p>
+<div class="bars">
+<div class="bar"><span>Eyes closed %</span><div class="track"><div style="width:45%;background:var(--sf)"></div></div><b>45</b></div>
+<div class="bar"><span>Blink length</span><div class="track"><div style="width:30%;background:#60a5fa"></div></div><b>30</b></div>
+<div class="bar"><span>Microsleeps</span><div class="track"><div style="width:25%;background:#a78bfa"></div></div><b>25</b></div>
+</div>
+<div class="lv"><div style="color:var(--gr)">0–39 Alert</div><div style="color:var(--am)">40–69 Tired</div><div style="color:var(--rd)">70–100 Danger</div></div>
+</div></section>
+
+<style>
+.dls{background:#0b1224;border-top:1px solid var(--line)}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
+.d{background:linear-gradient(180deg,var(--hi),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.d b{font:600 16px Poppins,sans-serif}
+.d span{color:var(--mut);font-size:14px;flex:1}
+.d a{margin-top:8px;min-height:44px}
+h3.sub{font-size:21px;margin:34px 0 4px}
+.all{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+</style>
+<section class="dls" id="downloads"><div class="w">
+<h2>Downloads</h2>
+<p class="lead">Everything needed to build Jaagrit: the app, the glasses code and every 3D print file.</p>
+<div class="all"><a class="btn p" href="downloads/Jaagrit_Everything.zip" download>Download everything (zip)</a><a class="btn" href="https://github.com/AnishUppalapti/Jaagrit">View source on GitHub</a></div>
+<h3 class="sub">App and code</h3><div class="dg" id="code"></div>
+<h3 class="sub">3D prints: pocket box</h3><div class="dg" id="box"></div>
+<h3 class="sub">3D prints: glasses parts</h3><div class="dg" id="gl"></div>
+<p style="color:var(--mut);margin-top:26px">Print in white PLA, 0.2 mm layers, 20–30% infill, no supports. Print either a plate file or the separate parts, not both. PLA softens around 55 °C, so keep the parts out of a hot parked car.</p>
+</div></section>
+
+<style>
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer b{color:var(--am);font-family:Poppins}
+</style>
+<footer><div class="w"><b>Jaagrit</b> · Stay awake. Stay alive. · Novaris, RMK college, Junior category. A student working model, not a certified safety device.</div></footer>
+
+<script>
+{
+const F={
+code:[["downloads/Jaagrit_App_v8_2.zip","Android app v8.2","Open the JaagritAndroid folder in Android Studio, then Build → Generate APKs."],
+["downloads/Jaagrit_Glasses_Code_v3_4.zip","Glasses code v3.4","ESP32 sketch for Arduino IDE. Board: ESP32 Dev Module, partition Huge APP."]],
+box:[["3d-prints/pocket-box/pocket_box_plate.stl","Full plate","Body, battery door and side panel in one print."],
+["3d-prints/pocket-box/pocket_box_body.stl","Box body","10.4 × 5.4 × 5.7 cm"],
+["3d-prints/pocket-box/pocket_box_battery_door.stl","Battery door","10.4 × 5.4 × 0.8 cm"],
+["3d-prints/pocket-box/pocket_box_side_panel.stl","Side panel","5.4 × 2.5 × 0.8 cm"]],
+gl:[["3d-prints/glasses-parts/glasses_parts_plate.stl","Full plate","Every clamp, the counterweight and 3 cable clips."],
+["3d-prints/glasses-parts/glasses_ir_sensor_clamp.stl","IR sensor clamp","2.8 × 1.8 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_ear_buzzer_clip.stl","Ear buzzer clip","1.6 × 1.3 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_motor_clip.stl","Vibration motor clip","1.4 × 1.4 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_cable_clip.stl","Cable clip","Print 3. 1.7 × 1.2 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_counterweight.stl","Counterweight","Holds 8 M4 nuts. 3.0 × 2.1 × 1.5 cm"]]};
+for(const k in F)document.getElementById(k).innerHTML=F[k].map(([h,t,d])=>`<div class="d"><b>${t}</b><span>${d}</span><a class="btn" href="${h}" download>Download</a></div>`).join('');
+}
+</script>
+</body></html>
