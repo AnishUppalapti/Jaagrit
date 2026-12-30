@@ -25,7 +25,7 @@ and auto-calls a chosen contact if the driver doesn't respond.
 
 ## Printing
 
-White PLA, 0.2 mm layers, 20–30% infill, no supports. Print either the plate file or the separate parts, not both.
+White PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill; tighten their M2 screws gently. Print either the plate file or the separate parts, not both.
 PLA softens around 55 °C — don't leave the parts in a parked car in the sun.
 
 ## Status
