@@ -1,0 +1,34 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.driveawake.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.driveawake.app'
+        minSdk 26          // Android 8.0 and newer
+        targetSdk 34       // keep 34: Android 15 changes the screen layout for apps targeting 35
+        versionCode 10
+        versionName '8.2'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+// No extra libraries: the app uses only built-in Android features.
