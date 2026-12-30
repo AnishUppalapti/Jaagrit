@@ -163,7 +163,7 @@ h3.sub{font-size:21px;margin:34px 0 4px}
 <h3 class="sub">App and code</h3><div class="dg" id="code"></div>
 <h3 class="sub">3D prints: pocket box</h3><div class="dg" id="box"></div>
 <h3 class="sub">3D prints: glasses parts</h3><div class="dg" id="gl"></div>
-<p style="color:var(--mut);margin-top:26px">Print in white PLA, 0.2 mm layers, 20–30% infill, no supports. Print either a plate file or the separate parts, not both. PLA softens around 55 °C, so keep the parts out of a hot parked car.</p>
+<p style="color:var(--mut);margin-top:26px">Print in white PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill, and tighten their M2 screws gently. Print either a plate file or the separate parts, not both. PLA softens around 55 °C, so keep the parts out of a hot parked car.</p>
 </div></section>
 
 <style>
@@ -182,11 +182,11 @@ box:[["3d-prints/pocket-box/pocket_box_plate.stl","Full plate","Body, battery do
 ["3d-prints/pocket-box/pocket_box_battery_door.stl","Battery door","10.4 × 5.4 × 0.8 cm"],
 ["3d-prints/pocket-box/pocket_box_side_panel.stl","Side panel","5.4 × 2.5 × 0.8 cm"]],
 gl:[["3d-prints/glasses-parts/glasses_parts_plate.stl","Full plate","Every clamp, the counterweight and 3 cable clips."],
-["3d-prints/glasses-parts/glasses_ir_sensor_clamp.stl","IR sensor clamp","2.8 × 1.8 × 1.4 cm"],
-["3d-prints/glasses-parts/glasses_ear_buzzer_clip.stl","Ear buzzer clip","1.6 × 1.3 × 1.4 cm"],
-["3d-prints/glasses-parts/glasses_motor_clip.stl","Vibration motor clip","1.4 × 1.4 × 1.4 cm"],
-["3d-prints/glasses-parts/glasses_cable_clip.stl","Cable clip","Print 3. 1.7 × 1.2 × 1.4 cm"],
-["3d-prints/glasses-parts/glasses_counterweight.stl","Counterweight","Holds 8 M4 nuts. 3.0 × 2.1 × 1.5 cm"]]};
+["3d-prints/glasses-parts/glasses_ir_sensor_clamp.stl","IR sensor clamp","2.8 × 2.0 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_ear_buzzer_clip.stl","Ear buzzer clip","1.8 × 1.3 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_motor_clip.stl","Vibration motor clip","1.6 × 1.4 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_cable_clip.stl","Cable clip","Print 3. 1.9 × 1.2 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_counterweight.stl","Counterweight","Holds 8 M4 nuts. 3.0 × 2.3 × 1.5 cm"]]};
 for(const k in F)document.getElementById(k).innerHTML=F[k].map(([h,t,d])=>`<div class="d"><b>${t}</b><span>${d}</span><a class="btn" href="${h}" download>Download</a></div>`).join('');
 }
 </script>
