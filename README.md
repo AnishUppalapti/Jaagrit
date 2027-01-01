@@ -25,7 +25,7 @@ and auto-calls a chosen contact if the driver doesn't respond.
 
 ## Printing
 
-White PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill; tighten their screws gently. Print either the plate file or the separate parts, not both.
+White PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill; tighten their screws gently. Easiest: `3d-prints/Jaagrit_All_Parts_One_Plate.stl` prints all 11 parts at once (21.4 × 13.8 × 5.7 cm, 22 × 22 cm bed). Print only one option: the one-plate file, the two plate files, or the separate parts.
 PLA softens around 55 °C — don't leave the parts in a parked car in the sun.
 
 ## Status
