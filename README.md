@@ -11,7 +11,7 @@ and auto-calls a chosen contact if the driver doesn't respond.
 |---|---|
 | `app/` | Android app project (Jaagrit v8.2, Java). Open this folder in Android Studio → Build → Generate APKs. |
 | `glasses-code/` | `Jaagrit_ESP32_v3_4.ino` — ESP32 code for the glasses (Arduino IDE, board "ESP32 Dev Module", partition "Huge APP"). |
-| `3d-prints/pocket-box/` | Pocket box STLs: body, battery door, side panel, and one full plate. |
+| `3d-prints/` | **All 3D print files.** `pocket-box/`: body, battery door, side panel, ESP32 access hatch and one full plate. `glasses-parts/`: clamps, counterweight and one full plate. Also as one zip: `downloads/Jaagrit_3D_Print_Files.zip`. |
 | `3d-prints/glasses-parts/` | Glasses clamps (IR sensor, ear buzzer, vibration motor, cable clip ×3), counterweight, and one full plate. |
 
 ## How it works
@@ -25,10 +25,19 @@ and auto-calls a chosen contact if the driver doesn't respond.
 
 ## Printing
 
-White PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill; tighten their M2 screws gently. Print either the plate file or the separate parts, not both.
+White PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill; tighten their screws gently. Print either the plate file or the separate parts, not both.
 PLA softens around 55 °C — don't leave the parts in a parked car in the sun.
 
 ## Status
 
 Working model / prototype. The code is compile-checked and simulated; the 3D parts are software-checked and not yet
 test-printed. This is a student project, not a certified safety device.
+
+## Screws to buy
+
+| Screw | Need | Buy | Used for |
+|---|---|---|---|
+| M3 × 8 mm pan-head self-tapping | 6 | 8 | Battery door, side panel, ESP32 hatch, MPU6050 ×2, IR board |
+| M2 × 8 mm pan-head self-tapping | 16 | 20 | All glasses clamps, clips and counterweight |
+| M2.5 × 12 mm pan-head + M2.5 nut | 4 + 4 | 5 + 5 | ESP32 only (holes too small for M3) |
+| M4 steel hex nut | up to 8 | 8 | Counterweight ballast |

@@ -159,11 +159,18 @@ h3.sub{font-size:21px;margin:34px 0 4px}
 <section class="dls" id="downloads"><div class="w">
 <h2>Downloads</h2>
 <p class="lead">Everything needed to build Jaagrit: the app, the glasses code and every 3D print file.</p>
-<div class="all"><a class="btn p" href="downloads/Jaagrit_Everything.zip" download>Download everything (zip)</a><a class="btn" href="https://github.com/AnishUppalapti/Jaagrit">View source on GitHub</a></div>
+<div class="all"><a class="btn p" href="downloads/Jaagrit_Everything.zip" download>Download everything (zip)</a><a class="btn" href="downloads/Jaagrit_3D_Print_Files.zip" download>All 3D print files (zip)</a><a class="btn" href="https://github.com/AnishUppalapti/Jaagrit">View source on GitHub</a></div>
 <h3 class="sub">App and code</h3><div class="dg" id="code"></div>
 <h3 class="sub">3D prints: pocket box</h3><div class="dg" id="box"></div>
 <h3 class="sub">3D prints: glasses parts</h3><div class="dg" id="gl"></div>
-<p style="color:var(--mut);margin-top:26px">Print in white PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill, and tighten their M2 screws gently. Print either a plate file or the separate parts, not both. PLA softens around 55 °C, so keep the parts out of a hot parked car.</p>
+<p style="color:var(--mut);margin-top:26px">Print in white PLA, 0.2 mm layers, no supports. Box: 20–30% infill. Glasses clamps: 4 walls, 100% infill, and tighten their screws gently. Print either a plate file or the separate parts, not both. PLA softens around 55 °C, so keep the parts out of a hot parked car.</p>
+<h3 style="margin-top:22px">Screws to buy</h3>
+<ul style="color:var(--mut);line-height:1.7">
+<li><b>M3 × 8 mm pan-head self-tapping</b>: 6 (buy 8). Battery door, side panel, ESP32 hatch, MPU6050 (2), IR board.</li>
+<li><b>M2 × 8 mm pan-head self-tapping</b>: 16 (buy 20). Every glasses clamp, clip and the counterweight.</li>
+<li><b>M2.5 × 12 mm pan-head + M2.5 nut</b>: 4 of each (buy 5). ESP32 only, because its holes are too small for M3.</li>
+<li><b>M4 steel hex nuts</b>: up to 8, used as weight in the counterweight.</li>
+</ul>
 </div></section>
 
 <style>
@@ -177,12 +184,13 @@ footer b{color:var(--am);font-family:Poppins}
 const F={
 code:[["downloads/Jaagrit_App_v8_2.zip","Android app v8.2","Open the JaagritAndroid folder in Android Studio, then Build → Generate APKs."],
 ["downloads/Jaagrit_Glasses_Code_v3_4.zip","Glasses code v3.4","ESP32 sketch for Arduino IDE. Board: ESP32 Dev Module, partition Huge APP."]],
-box:[["3d-prints/pocket-box/pocket_box_plate.stl","Full plate","Body, battery door and side panel in one print."],
+box:[["3d-prints/pocket-box/pocket_box_plate.stl","Full plate","Body, battery door, side panel and hatch in one print."],
 ["3d-prints/pocket-box/pocket_box_body.stl","Box body","10.4 × 5.4 × 5.7 cm"],
 ["3d-prints/pocket-box/pocket_box_battery_door.stl","Battery door","10.4 × 5.4 × 0.8 cm"],
-["3d-prints/pocket-box/pocket_box_side_panel.stl","Side panel","5.4 × 2.5 × 0.8 cm"]],
+["3d-prints/pocket-box/pocket_box_side_panel.stl","Side panel","5.4 × 2.5 × 0.9 cm"],
+["3d-prints/pocket-box/pocket_box_hatch.stl","ESP32 access hatch","2.4 × 2.2 × 0.9 cm, one M3 × 8 mm screw"]],
 gl:[["3d-prints/glasses-parts/glasses_parts_plate.stl","Full plate","Every clamp, the counterweight and 3 cable clips."],
-["3d-prints/glasses-parts/glasses_ir_sensor_clamp.stl","IR sensor clamp","2.8 × 2.0 × 1.4 cm"],
+["3d-prints/glasses-parts/glasses_ir_sensor_clamp.stl","IR sensor clamp","2.8 × 2.3 × 1.4 cm"],
 ["3d-prints/glasses-parts/glasses_ear_buzzer_clip.stl","Ear buzzer clip","1.8 × 1.3 × 1.4 cm"],
 ["3d-prints/glasses-parts/glasses_motor_clip.stl","Vibration motor clip","1.6 × 1.4 × 1.4 cm"],
 ["3d-prints/glasses-parts/glasses_cable_clip.stl","Cable clip","Print 3. 1.9 × 1.2 × 1.4 cm"],
